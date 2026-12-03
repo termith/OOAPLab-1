@@ -83,7 +83,7 @@ class HashTable[T: Hashable]:
         return len(self.__slots)
 
     def size(self) -> int:
-        return len(self.__slots) - self.__slots.count(None)
+        return self.__count
 
     @staticmethod
     def hash_function_name() -> str:
