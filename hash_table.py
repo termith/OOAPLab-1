@@ -45,6 +45,12 @@ class HashTable[T: Hashable]:
         """
         return self.__slots[self.__hash_function(value)] == value
 
+    def index_of(self, value: T) -> int:
+        """
+        Запрос
+        """
+        return self.__hash_function(value)
+
     def remove(self, value: T) -> None:
         """
         Команда
