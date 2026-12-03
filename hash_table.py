@@ -42,7 +42,6 @@ class HashTable[T: Hashable]:
     def contains(self, value: T) -> bool:
         """
         Запрос
-        Предусловие: таблица не пуста
         """
         return self.__slots[self.__hash_function(value)] == value
 
