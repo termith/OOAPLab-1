@@ -1,4 +1,6 @@
 from collections.abc import Hashable
+
+
 class HashTable[T: Hashable]:
 
     ADD_OK = 0
@@ -19,6 +21,11 @@ class HashTable[T: Hashable]:
         self.__add_status = self.ADD_NIL
         self.__remove_status = self.REMOVE_NIL
         self.__count = 0
+
+    def __iter__(self):
+        for el in self.__slots:
+            if el is not None:
+                yield el
 
     def add(self, value: T) -> None:
         """
