@@ -1,4 +1,4 @@
-from collections.abc import Hashable
+from collections.abc import Hashable, Iterator
 
 
 class HashTable[T: Hashable]:
@@ -22,7 +22,7 @@ class HashTable[T: Hashable]:
         self.__remove_status = self.REMOVE_NIL
         self.__count = 0
 
-    def __iter__(self):
+    def __iter__(self) -> Iterator[T]:
         for el in self.__slots:
             if el is not None:
                 yield el
